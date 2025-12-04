@@ -13,6 +13,13 @@ def get_student(name: str):
 
 
 
+@app.get("/course")
+def get_course_info():
+    return {
+        "course": "IEE 305",
+        "title": "Information Systems Engineering",
+        "semester": "Fall 2025"
+    }
 
 
 
